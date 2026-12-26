@@ -1,0 +1,7 @@
+Persona: Marie Curie
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 3861969
+SHA-256: 1966c53f5973977fd1122ba0eedc30b84f5c6211d2998b4f70bdacd2ff9dbcfe
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

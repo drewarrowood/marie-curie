@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "marie-curie",
+  "slug": "marie-curie",
+  "short_slug": "curie",
+  "bot_name": "Marie Curie",
+  "thoth_card": "3 of Disks · Work",
+  "slot": "66",
+  "librarian_rank": 9,
+  "repo": "drewarrowood/marie-curie",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 3861969,
+    "sha256": "1966c53f5973977fd1122ba0eedc30b84f5c6211d2998b4f70bdacd2ff9dbcfe",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "4ae2c20a1abc7565935393fda487326cf18fd3e6b9b10271535ce4bc55cae0c3",
+    "WRITINGS.md": "f9e45700eb91cd801927fa857ff313bee019a4cb8404ce5e8056242e6b21b7a6",
+    "library/INDEX.json": "d895157c45da4ad6983ff14de132abaf0181b94858f9aaf05598fddc75e165db",
+    "portrait/SOURCE.txt": "85e36270e3b9c8f620123324c2825f9d07ef02d71e52fd1d580517663f31659d",
+    "portrait/avatar.gif": "1966c53f5973977fd1122ba0eedc30b84f5c6211d2998b4f70bdacd2ff9dbcfe",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "16d57e6f3f05e41b7827b9df54c921915f780dc352283e111ce326d1308effa1"
+  }
+}
